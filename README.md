@@ -97,4 +97,4 @@ GitHub: https://github.com/ts-satti
 LinkedIn: https://www.linkedin.com/in/tashmam-shafique-82788731b/
 
 📄 License
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under the MIT License - see the [License](LICENSE) file for details.
