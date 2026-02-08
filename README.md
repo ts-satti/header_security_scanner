@@ -1,8 +1,7 @@
 ﻿# 🔒 Security Header Scanner
-
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
 ![Python Version](https://img.shields.io/badge/python-3.8+-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
-![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
 
 # ⚠️ SECURITY HEADER SCANNER - EDUCATIONAL USE ONLY
 
@@ -35,6 +34,14 @@ A professional command-line security scanner that checks websites for critical s
 - **⏱️ Rate Limiting** - Configurable delays between requests
 - **🔄 Error Recovery** - Graceful handling of connection failures
 - **🎨 Color-coded Output** - Instant visual risk assessment
+
+### **Author**
+  GitHub: https://github.com/ts-satti
+  LinkedIn: https://www.linkedin.com/in/tashmam-shafique-82788731b/
+
+### **📄 License**
+  This project is licensed under the MIT License - see the [License](LICENSE) file for details.
+
 
 ### **Command-Line Interface**
 ```bash
@@ -74,7 +81,7 @@ python scanner.py example.com www.example2.com
 
 
 
-Advance Feature
+**Advance Feature**
 
 # Scan from file with JSON export
 python scanner.py --file urls.txt --json
@@ -86,15 +93,5 @@ python scanner.py --file production_sites.txt --check-ssl
 python scanner.py --file large_list.txt --delay 1.5
 
 # Combined features
-python scanner.py --file urls.txt --json --check-ssl --delay 2
+python scanner.py --file urls.txt --json --check-ssl --delay 2 ###
 
-
-
-
-Author
-
-GitHub: https://github.com/ts-satti
-LinkedIn: https://www.linkedin.com/in/tashmam-shafique-82788731b/
-
-📄 License
-This project is licensed under the MIT License - see the [License](LICENSE) file for details.
